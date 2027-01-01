@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 3000;
 initializeDatabase();
 
 app.get("/", (req, res) => {
-  res.send("Working as expected");
+  res.send("Working as expected yeah");
 });
 
 app.listen(PORT, () => {
