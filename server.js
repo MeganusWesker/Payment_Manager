@@ -9,6 +9,8 @@ const app = express();
 config({ path: ".env" });
 const PORT = process.env.PORT || 3000;
 
+app.use(express.json());
+
 initializeDatabase();
 
 app.get("/", (req, res) => {
