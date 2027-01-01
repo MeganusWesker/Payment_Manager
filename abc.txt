@@ -1,0 +1,29 @@
+users:
+   id: int primaryKey
+   email: unique, string
+   name: string required or optional
+   password: required string
+   timestamp
+
+accounts:
+    id: int primaryKey
+    user_id: foreignKey from user required
+    type: savings, salried etc. though it's not really necesary
+    status: active,blocked etc.
+    total_balance: number defaults 0
+    timestamp
+
+transactions: 
+       id: int primaryKey
+       accounts: maybe array to just know which account or accounts made
+       type: like self topup or transfer etc.
+       timestamps when did it happened
+       status: failed or suceeed
+
+ledger:
+    id primaryKey
+    transactionsId
+    senderAccountId or maybe use the transactionsId
+    recieverAccountId
+    type: credit or recieved
+    timestamp
